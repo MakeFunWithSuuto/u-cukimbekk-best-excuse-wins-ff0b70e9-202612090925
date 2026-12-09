@@ -1,6 +1,6 @@
 import os
 
-LINE = "Sorry the report's late: my out-of-office and Dave's have been politely replying to each other since Tuesday, and it felt rude to interrupt."
+LINE = "I'd have sent it Friday, but you thanked me in advance, and I've never handled unearned gratitude well."
 
 
 def main():
